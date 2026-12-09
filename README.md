@@ -118,16 +118,6 @@ Open `http://localhost:5173` in your browser. Vite automatically proxies `/api/*
 
 ---
 
-## API Endpoints
-
-- `GET /api/health` — Service status and active AI mode
-- `GET /api/market/overview` — NIFTY 50, SENSEX, and featured NSE stocks
-- `GET /api/stock/{ticker}` — Quote, fundamental metrics, risk stats, and news
-- `GET /api/stock/{ticker}/history?period=3mo` — Historical OHLCV series (`1mo`, `3mo`, `6mo`, `1y`)
-- `POST /api/analyze` — Run 3-agent debate and save report
-- `GET /api/history` & `GET /api/history/{report_id}` — List and retrieve saved reports
-- `GET /api/portfolio`, `POST /api/portfolio`, `POST /api/portfolio/remove`, `POST /api/portfolio/reset` — Virtual ₹1,00,000 paper portfolio
-- `GET /api/market-shock/{ticker}`, `POST /api/market-shock`, `POST /api/market-shock/rerun`, `POST /api/market-shock/clear/{ticker}` — Live Market Shock feed & before/after rerun
 
 ---
 
