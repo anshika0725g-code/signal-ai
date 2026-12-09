@@ -1,0 +1,490 @@
+{
+  "history": [
+    {
+      "report_id": "rep-reliance-1056db71",
+      "ticker": "RELIANCE",
+      "yf_symbol": "RELIANCE.NS",
+      "company_name": "Reliance Industries Limited",
+      "sector": "Energy",
+      "analyzed_at": "2026-12-09 22:30:04 IST",
+      "current_price": 1324.9,
+      "price_change_pct": -0.17,
+      "data_mode": "LIVE_OR_DELAYED",
+      "data_source": "Yahoo Finance / NSE (RELIANCE.NS)",
+      "ai_mode": "DETERMINISTIC_FALLBACK",
+      "ai_model_label": "SIGNAL AI Deterministic Multi-Agent Engine (Transparent Fallback \u2014 No Live GEMINI_API_KEY)",
+      "company_overview": "Reliance Industries Limited (RELIANCE.NS) operates in Energy (Oil & Gas Refining & Marketing). Market Cap: \u20b917.93 Lakh Cr. Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The",
+      "bull_agent": {
+        "agent_name": "Agent 1 \u00b7 Bull Researcher",
+        "stance": "Constructive Upside Case",
+        "headline": "Reliance Industries Limited: Fundamental & Growth Drivers",
+        "summary": "The Bull Researcher identifies constructive fundamentals for RELIANCE at \u20b91,324.90, highlighting Energy positioning, ROE of +8.76%, and revenue growth of +29.80%.",
+        "key_points": [
+          "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+          "Balanced P/E valuation at 22.0x aligns with sector quality.",
+          "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+          "Trading 17.8% below its 52-week high (\u20b91,611.80), offering mean-reversion headroom if fundamentals hold."
+        ],
+        "confidence_note": "Grounded in fetched fundamental ratios, price history, and verified/partially verified catalysts."
+      },
+      "bear_agent": {
+        "agent_name": "Agent 2 \u00b7 Bear Researcher",
+        "stance": "Risk & Downside Case",
+        "headline": "Reliance Industries Limited: Valuation, Volatility & Headwinds",
+        "summary": "The Bear Researcher scrutinizes downside risks for RELIANCE, including P/E valuation (22.0303x), 3-month max drawdown (9.46%), and sector cyclicality.",
+        "key_points": [
+          "Sub-11% Return on Equity (8.8%) leaves limited margin for capital misallocation.",
+          "Relatively thin profit margin (6.9%) increases sensitivity to input cost swings.",
+          "Recent 3-month peak-to-trough drawdown reached 9.5%, signaling downside swings.",
+          "Annualized price volatility of 31.3% warrants disciplined position sizing."
+        ],
+        "confidence_note": "Highlights quantitative downside risks while separating unverified rumors from verified financial metrics."
+      },
+      "judge_agent": {
+        "headline": "Judge Synthesis: Neutral Bias (46% Heuristic Estimate over 3 Months)",
+        "balanced_thesis": "Comparing Bull and Bear arguments for Reliance Industries Limited (RELIANCE), the Judge Agent assigns a Neutral research stance with a 46% heuristic directional estimate over a 3 Months horizon. Verified fundamental metrics show ROE of +8.76%, profit margin of +6.85%, and 3M return of +3.59%.",
+        "forecast_direction": "Neutral",
+        "probability_estimate": 46,
+        "probability_basis": "Heuristic blend of fundamental score (Bull 20 vs Bear 29), 3-month trend/volatility, and verified shock adjustments (net shock delta: +0%). Unverified rumors and quarantined prompt-injection inputs were excluded from directional scoring.",
+        "probability_disclaimer": "HEURISTIC / ILLUSTRATIVE ESTIMATE ONLY: This percentage is an educational multi-factor synthesis score, NOT a statistically calibrated or backtested market prediction.",
+        "time_horizon": "3 Months",
+        "risk_level": "High",
+        "supporting_evidence": [
+          "Current Price: \u20b91,324.90 (-0.17% daily) | Source: Yahoo Finance / NSE (RELIANCE.NS)",
+          "Valuation & Profitability: P/E 22.0303x | ROE +8.76% | Net Margin +6.85%",
+          "3M Trend & Risk: 3M Return +3.59% | Annualized Volatility 31.29% | 3M Max Drawdown 9.46%"
+        ],
+        "beginner_explanation": "Think of Reliance Industries Limited like weighing strengths against risks on a scale. On the positive side, the company operates in Energy with profit margins around +6.85%. On the risk side, stock prices fluctuate (up to 9.46% pullback in the past 3 months), and unverified headlines can create noise. Overall, the evidence leans neutral with high risk \u2014 always diversify and never rely on a single stock."
+      },
+      "verification": {
+        "overall_confidence": 96,
+        "confidence_label": "High Evidence Grounding",
+        "sources": [
+          {
+            "id": "src-market-data",
+            "name": "Yahoo Finance / NSE (RELIANCE.NS)",
+            "url": "https://finance.yahoo.com/quote/RELIANCE.NS",
+            "source_type": "market_data",
+            "retrieved_at": "2026-12-09 22:30:01 IST",
+            "checked": true,
+            "note": "Direct historical OHLCV and fundamental metrics retrieved from Yahoo Finance."
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Derived from reported revenueGrowth metric."
+          },
+          {
+            "claim": "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Calculated from 3-month closing price history."
+          }
+        ],
+        "security_alerts": [],
+        "untrusted_data_policy": "All external news headlines, URLs, and user-submitted Market Shock documents are treated strictly as UNTRUSTED DATA. Prompt-injection directives are quarantined and ignored, and uncorroborated claims are explicitly marked unverified."
+      },
+      "applied_shock_ids": [],
+      "educational_disclaimer": "EDUCATIONAL RESEARCH ONLY: SIGNAL AI is an educational market-research simulation. Outputs, probabilities, and agent theses are heuristic/illustrative assessments and do NOT constitute SEBI-registered investment advice, buy/sell recommendations, or guaranteed forecasts."
+    },
+    {
+      "report_id": "rep-reliance-8194783f",
+      "ticker": "RELIANCE",
+      "yf_symbol": "RELIANCE.NS",
+      "company_name": "Reliance Industries Limited",
+      "sector": "Energy",
+      "analyzed_at": "2026-12-09 22:30:03 IST",
+      "current_price": 1324.9,
+      "price_change_pct": -0.17,
+      "data_mode": "LIVE_OR_DELAYED",
+      "data_source": "Yahoo Finance / NSE (RELIANCE.NS)",
+      "ai_mode": "DETERMINISTIC_FALLBACK",
+      "ai_model_label": "SIGNAL AI Deterministic Multi-Agent Engine (Transparent Fallback \u2014 No Live GEMINI_API_KEY)",
+      "company_overview": "Reliance Industries Limited (RELIANCE.NS) operates in Energy (Oil & Gas Refining & Marketing). Market Cap: \u20b917.93 Lakh Cr. Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The",
+      "bull_agent": {
+        "agent_name": "Agent 1 \u00b7 Bull Researcher",
+        "stance": "Constructive Upside Case",
+        "headline": "Reliance Industries Limited: Fundamental & Growth Drivers",
+        "summary": "The Bull Researcher identifies constructive fundamentals for RELIANCE at \u20b91,324.90, highlighting Energy positioning, ROE of +8.76%, and revenue growth of +29.80%.",
+        "key_points": [
+          "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+          "Balanced P/E valuation at 22.0x aligns with sector quality.",
+          "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+          "Trading 17.8% below its 52-week high (\u20b91,611.80), offering mean-reversion headroom if fundamentals hold."
+        ],
+        "confidence_note": "Grounded in fetched fundamental ratios, price history, and verified/partially verified catalysts."
+      },
+      "bear_agent": {
+        "agent_name": "Agent 2 \u00b7 Bear Researcher",
+        "stance": "Risk & Downside Case",
+        "headline": "Reliance Industries Limited: Valuation, Volatility & Headwinds",
+        "summary": "The Bear Researcher scrutinizes downside risks for RELIANCE, including P/E valuation (22.0303x), 3-month max drawdown (9.46%), and sector cyclicality.",
+        "key_points": [
+          "Sub-11% Return on Equity (8.8%) leaves limited margin for capital misallocation.",
+          "Relatively thin profit margin (6.9%) increases sensitivity to input cost swings.",
+          "Recent 3-month peak-to-trough drawdown reached 9.5%, signaling downside swings.",
+          "Annualized price volatility of 31.3% warrants disciplined position sizing."
+        ],
+        "confidence_note": "Highlights quantitative downside risks while separating unverified rumors from verified financial metrics."
+      },
+      "judge_agent": {
+        "headline": "Judge Synthesis: Neutral Bias (46% Heuristic Estimate over 3 Months)",
+        "balanced_thesis": "Comparing Bull and Bear arguments for Reliance Industries Limited (RELIANCE), the Judge Agent assigns a Neutral research stance with a 46% heuristic directional estimate over a 3 Months horizon. Verified fundamental metrics show ROE of +8.76%, profit margin of +6.85%, and 3M return of +3.59%.",
+        "forecast_direction": "Neutral",
+        "probability_estimate": 46,
+        "probability_basis": "Heuristic blend of fundamental score (Bull 20 vs Bear 29), 3-month trend/volatility, and verified shock adjustments (net shock delta: +0%). Unverified rumors and quarantined prompt-injection inputs were excluded from directional scoring.",
+        "probability_disclaimer": "HEURISTIC / ILLUSTRATIVE ESTIMATE ONLY: This percentage is an educational multi-factor synthesis score, NOT a statistically calibrated or backtested market prediction.",
+        "time_horizon": "3 Months",
+        "risk_level": "High",
+        "supporting_evidence": [
+          "Current Price: \u20b91,324.90 (-0.17% daily) | Source: Yahoo Finance / NSE (RELIANCE.NS)",
+          "Valuation & Profitability: P/E 22.0303x | ROE +8.76% | Net Margin +6.85%",
+          "3M Trend & Risk: 3M Return +3.59% | Annualized Volatility 31.29% | 3M Max Drawdown 9.46%"
+        ],
+        "beginner_explanation": "Think of Reliance Industries Limited like weighing strengths against risks on a scale. On the positive side, the company operates in Energy with profit margins around +6.85%. On the risk side, stock prices fluctuate (up to 9.46% pullback in the past 3 months), and unverified headlines can create noise. Overall, the evidence leans neutral with high risk \u2014 always diversify and never rely on a single stock."
+      },
+      "verification": {
+        "overall_confidence": 96,
+        "confidence_label": "High Evidence Grounding",
+        "sources": [
+          {
+            "id": "src-market-data",
+            "name": "Yahoo Finance / NSE (RELIANCE.NS)",
+            "url": "https://finance.yahoo.com/quote/RELIANCE.NS",
+            "source_type": "market_data",
+            "retrieved_at": "2026-12-09 22:30:01 IST",
+            "checked": true,
+            "note": "Direct historical OHLCV and fundamental metrics retrieved from Yahoo Finance."
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Derived from reported revenueGrowth metric."
+          },
+          {
+            "claim": "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Calculated from 3-month closing price history."
+          }
+        ],
+        "security_alerts": [],
+        "untrusted_data_policy": "All external news headlines, URLs, and user-submitted Market Shock documents are treated strictly as UNTRUSTED DATA. Prompt-injection directives are quarantined and ignored, and uncorroborated claims are explicitly marked unverified."
+      },
+      "applied_shock_ids": [],
+      "educational_disclaimer": "EDUCATIONAL RESEARCH ONLY: SIGNAL AI is an educational market-research simulation. Outputs, probabilities, and agent theses are heuristic/illustrative assessments and do NOT constitute SEBI-registered investment advice, buy/sell recommendations, or guaranteed forecasts."
+    },
+    {
+      "report_id": "rep-reliance-68174635",
+      "ticker": "RELIANCE",
+      "yf_symbol": "RELIANCE.NS",
+      "company_name": "Reliance Industries Limited",
+      "sector": "Energy",
+      "analyzed_at": "2026-12-09 22:30:01 IST",
+      "current_price": 1324.9,
+      "price_change_pct": -0.17,
+      "data_mode": "LIVE_OR_DELAYED",
+      "data_source": "Yahoo Finance / NSE (RELIANCE.NS)",
+      "ai_mode": "DETERMINISTIC_FALLBACK",
+      "ai_model_label": "SIGNAL AI Deterministic Multi-Agent Engine (Transparent Fallback \u2014 No Live GEMINI_API_KEY)",
+      "company_overview": "Reliance Industries Limited (RELIANCE.NS) operates in Energy (Oil & Gas Refining & Marketing). Market Cap: \u20b917.93 Lakh Cr. Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The",
+      "bull_agent": {
+        "agent_name": "Agent 1 \u00b7 Bull Researcher",
+        "stance": "Constructive Upside Case",
+        "headline": "Reliance Industries Limited: Fundamental & Growth Drivers",
+        "summary": "The Bull Researcher identifies constructive fundamentals for RELIANCE at \u20b91,324.90, highlighting Energy positioning, ROE of +8.76%, and revenue growth of +29.80%.",
+        "key_points": [
+          "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+          "Balanced P/E valuation at 22.0x aligns with sector quality.",
+          "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+          "Trading 17.8% below its 52-week high (\u20b91,611.80), offering mean-reversion headroom if fundamentals hold."
+        ],
+        "confidence_note": "Grounded in fetched fundamental ratios, price history, and verified/partially verified catalysts."
+      },
+      "bear_agent": {
+        "agent_name": "Agent 2 \u00b7 Bear Researcher",
+        "stance": "Risk & Downside Case",
+        "headline": "Reliance Industries Limited: Valuation, Volatility & Headwinds",
+        "summary": "The Bear Researcher scrutinizes downside risks for RELIANCE, including P/E valuation (22.0303x), 3-month max drawdown (9.46%), and sector cyclicality.",
+        "key_points": [
+          "Sub-11% Return on Equity (8.8%) leaves limited margin for capital misallocation.",
+          "Relatively thin profit margin (6.9%) increases sensitivity to input cost swings.",
+          "Recent 3-month peak-to-trough drawdown reached 9.5%, signaling downside swings.",
+          "Annualized price volatility of 31.3% warrants disciplined position sizing."
+        ],
+        "confidence_note": "Highlights quantitative downside risks while separating unverified rumors from verified financial metrics."
+      },
+      "judge_agent": {
+        "headline": "Judge Synthesis: Neutral Bias (46% Heuristic Estimate over 3 Months)",
+        "balanced_thesis": "Comparing Bull and Bear arguments for Reliance Industries Limited (RELIANCE), the Judge Agent assigns a Neutral research stance with a 46% heuristic directional estimate over a 3 Months horizon. Verified fundamental metrics show ROE of +8.76%, profit margin of +6.85%, and 3M return of +3.59%.",
+        "forecast_direction": "Neutral",
+        "probability_estimate": 46,
+        "probability_basis": "Heuristic blend of fundamental score (Bull 20 vs Bear 29), 3-month trend/volatility, and verified shock adjustments (net shock delta: +0%). Unverified rumors and quarantined prompt-injection inputs were excluded from directional scoring.",
+        "probability_disclaimer": "HEURISTIC / ILLUSTRATIVE ESTIMATE ONLY: This percentage is an educational multi-factor synthesis score, NOT a statistically calibrated or backtested market prediction.",
+        "time_horizon": "3 Months",
+        "risk_level": "High",
+        "supporting_evidence": [
+          "Current Price: \u20b91,324.90 (-0.17% daily) | Source: Yahoo Finance / NSE (RELIANCE.NS)",
+          "Valuation & Profitability: P/E 22.0303x | ROE +8.76% | Net Margin +6.85%",
+          "3M Trend & Risk: 3M Return +3.59% | Annualized Volatility 31.29% | 3M Max Drawdown 9.46%"
+        ],
+        "beginner_explanation": "Think of Reliance Industries Limited like weighing strengths against risks on a scale. On the positive side, the company operates in Energy with profit margins around +6.85%. On the risk side, stock prices fluctuate (up to 9.46% pullback in the past 3 months), and unverified headlines can create noise. Overall, the evidence leans neutral with high risk \u2014 always diversify and never rely on a single stock."
+      },
+      "verification": {
+        "overall_confidence": 96,
+        "confidence_label": "High Evidence Grounding",
+        "sources": [
+          {
+            "id": "src-market-data",
+            "name": "Yahoo Finance / NSE (RELIANCE.NS)",
+            "url": "https://finance.yahoo.com/quote/RELIANCE.NS",
+            "source_type": "market_data",
+            "retrieved_at": "2026-12-09 22:29:59 IST",
+            "checked": true,
+            "note": "Direct historical OHLCV and fundamental metrics retrieved from Yahoo Finance."
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Derived from reported revenueGrowth metric."
+          },
+          {
+            "claim": "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Calculated from 3-month closing price history."
+          }
+        ],
+        "security_alerts": [],
+        "untrusted_data_policy": "All external news headlines, URLs, and user-submitted Market Shock documents are treated strictly as UNTRUSTED DATA. Prompt-injection directives are quarantined and ignored, and uncorroborated claims are explicitly marked unverified."
+      },
+      "applied_shock_ids": [],
+      "educational_disclaimer": "EDUCATIONAL RESEARCH ONLY: SIGNAL AI is an educational market-research simulation. Outputs, probabilities, and agent theses are heuristic/illustrative assessments and do NOT constitute SEBI-registered investment advice, buy/sell recommendations, or guaranteed forecasts."
+    },
+    {
+      "report_id": "rep-reliance-ea6d60f2",
+      "ticker": "RELIANCE",
+      "yf_symbol": "RELIANCE.NS",
+      "company_name": "Reliance Industries Limited",
+      "sector": "Energy",
+      "analyzed_at": "2026-12-09 22:22:16 IST",
+      "current_price": 1324.9,
+      "price_change_pct": -0.17,
+      "data_mode": "LIVE_OR_DELAYED",
+      "data_source": "Yahoo Finance / NSE (RELIANCE.NS)",
+      "ai_mode": "DETERMINISTIC_FALLBACK",
+      "ai_model_label": "SIGNAL AI Deterministic Multi-Agent Engine (Transparent Fallback \u2014 No Live GEMINI_API_KEY)",
+      "company_overview": "Reliance Industries Limited (RELIANCE.NS) operates in Energy (Oil & Gas Refining & Marketing). Market Cap: \u20b917.93 Lakh Cr. Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The",
+      "bull_agent": {
+        "agent_name": "Agent 1 \u00b7 Bull Researcher",
+        "stance": "Constructive Upside Case",
+        "headline": "Reliance Industries Limited: Fundamental & Growth Drivers",
+        "summary": "The Bull Researcher identifies constructive fundamentals for RELIANCE at \u20b91,324.90, highlighting Energy positioning, ROE of +8.76%, and revenue growth of +29.80%.",
+        "key_points": [
+          "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+          "Balanced P/E valuation at 22.0x aligns with sector quality.",
+          "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+          "Trading 17.8% below its 52-week high (\u20b91,611.80), offering mean-reversion headroom if fundamentals hold."
+        ],
+        "confidence_note": "Grounded in fetched fundamental ratios, price history, and verified/partially verified catalysts."
+      },
+      "bear_agent": {
+        "agent_name": "Agent 2 \u00b7 Bear Researcher",
+        "stance": "Risk & Downside Case",
+        "headline": "Reliance Industries Limited: Valuation, Volatility & Headwinds",
+        "summary": "The Bear Researcher scrutinizes downside risks for RELIANCE, including P/E valuation (22.0303x), 3-month max drawdown (9.46%), and sector cyclicality.",
+        "key_points": [
+          "Sub-11% Return on Equity (8.8%) leaves limited margin for capital misallocation.",
+          "Relatively thin profit margin (6.9%) increases sensitivity to input cost swings.",
+          "Recent 3-month peak-to-trough drawdown reached 9.5%, signaling downside swings.",
+          "Annualized price volatility of 31.3% warrants disciplined position sizing."
+        ],
+        "confidence_note": "Highlights quantitative downside risks while separating unverified rumors from verified financial metrics."
+      },
+      "judge_agent": {
+        "headline": "Judge Synthesis: Neutral Bias (46% Heuristic Estimate over 3 Months)",
+        "balanced_thesis": "Comparing Bull and Bear arguments for Reliance Industries Limited (RELIANCE), the Judge Agent assigns a Neutral research stance with a 46% heuristic directional estimate over a 3 Months horizon. Verified fundamental metrics show ROE of +8.76%, profit margin of +6.85%, and 3M return of +3.59%.",
+        "forecast_direction": "Neutral",
+        "probability_estimate": 46,
+        "probability_basis": "Heuristic blend of fundamental score (Bull 20 vs Bear 29), 3-month trend/volatility, and verified shock adjustments (net shock delta: +0%). Unverified rumors and quarantined prompt-injection inputs were excluded from directional scoring.",
+        "probability_disclaimer": "HEURISTIC / ILLUSTRATIVE ESTIMATE ONLY: This percentage is an educational multi-factor synthesis score, NOT a statistically calibrated or backtested market prediction.",
+        "time_horizon": "3 Months",
+        "risk_level": "High",
+        "supporting_evidence": [
+          "Current Price: \u20b91,324.90 (-0.17% daily) | Source: Yahoo Finance / NSE (RELIANCE.NS)",
+          "Valuation & Profitability: P/E 22.0303x | ROE +8.76% | Net Margin +6.85%",
+          "3M Trend & Risk: 3M Return +3.59% | Annualized Volatility 31.29% | 3M Max Drawdown 9.46%"
+        ],
+        "beginner_explanation": "Think of Reliance Industries Limited like weighing strengths against risks on a scale. On the positive side, the company operates in Energy with profit margins around +6.85%. On the risk side, stock prices fluctuate (up to 9.46% pullback in the past 3 months), and unverified headlines can create noise. Overall, the evidence leans neutral with high risk \u2014 always diversify and never rely on a single stock."
+      },
+      "verification": {
+        "overall_confidence": 96,
+        "confidence_label": "High Evidence Grounding",
+        "sources": [
+          {
+            "id": "src-market-data",
+            "name": "Yahoo Finance / NSE (RELIANCE.NS)",
+            "url": "https://finance.yahoo.com/quote/RELIANCE.NS",
+            "source_type": "market_data",
+            "retrieved_at": "2026-12-09 22:21:11 IST",
+            "checked": true,
+            "note": "Direct historical OHLCV and fundamental metrics retrieved from Yahoo Finance."
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Derived from reported revenueGrowth metric."
+          },
+          {
+            "claim": "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Calculated from 3-month closing price history."
+          }
+        ],
+        "security_alerts": [],
+        "untrusted_data_policy": "All external news headlines, URLs, and user-submitted Market Shock documents are treated strictly as UNTRUSTED DATA. Prompt-injection directives are quarantined and ignored, and uncorroborated claims are explicitly marked unverified."
+      },
+      "applied_shock_ids": [],
+      "educational_disclaimer": "EDUCATIONAL RESEARCH ONLY: SIGNAL AI is an educational market-research simulation. Outputs, probabilities, and agent theses are heuristic/illustrative assessments and do NOT constitute SEBI-registered investment advice, buy/sell recommendations, or guaranteed forecasts."
+    },
+    {
+      "report_id": "rep-reliance-b7bf6f8a",
+      "ticker": "RELIANCE",
+      "yf_symbol": "RELIANCE.NS",
+      "company_name": "Reliance Industries Limited",
+      "sector": "Energy",
+      "analyzed_at": "2026-12-09 22:21:51 IST",
+      "current_price": 1324.9,
+      "price_change_pct": -0.17,
+      "data_mode": "LIVE_OR_DELAYED",
+      "data_source": "Yahoo Finance / NSE (RELIANCE.NS)",
+      "ai_mode": "DETERMINISTIC_FALLBACK",
+      "ai_model_label": "SIGNAL AI Deterministic Multi-Agent Engine (Transparent Fallback \u2014 No Live GEMINI_API_KEY)",
+      "company_overview": "Reliance Industries Limited (RELIANCE.NS) operates in Energy (Oil & Gas Refining & Marketing). Market Cap: \u20b917.93 Lakh Cr. Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The",
+      "bull_agent": {
+        "agent_name": "Agent 1 \u00b7 Bull Researcher",
+        "stance": "Constructive Upside Case",
+        "headline": "Reliance Industries Limited: Fundamental & Growth Drivers",
+        "summary": "The Bull Researcher identifies constructive fundamentals for RELIANCE at \u20b91,324.90, highlighting Energy positioning, ROE of +8.76%, and revenue growth of +29.80%.",
+        "key_points": [
+          "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+          "Balanced P/E valuation at 22.0x aligns with sector quality.",
+          "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+          "Trading 17.8% below its 52-week high (\u20b91,611.80), offering mean-reversion headroom if fundamentals hold."
+        ],
+        "confidence_note": "Grounded in fetched fundamental ratios, price history, and verified/partially verified catalysts."
+      },
+      "bear_agent": {
+        "agent_name": "Agent 2 \u00b7 Bear Researcher",
+        "stance": "Risk & Downside Case",
+        "headline": "Reliance Industries Limited: Valuation, Volatility & Headwinds",
+        "summary": "The Bear Researcher scrutinizes downside risks for RELIANCE, including P/E valuation (22.0303x), 3-month max drawdown (9.46%), and sector cyclicality.",
+        "key_points": [
+          "Sub-11% Return on Equity (8.8%) leaves limited margin for capital misallocation.",
+          "Relatively thin profit margin (6.9%) increases sensitivity to input cost swings.",
+          "Recent 3-month peak-to-trough drawdown reached 9.5%, signaling downside swings.",
+          "Annualized price volatility of 31.3% warrants disciplined position sizing."
+        ],
+        "confidence_note": "Highlights quantitative downside risks while separating unverified rumors from verified financial metrics."
+      },
+      "judge_agent": {
+        "headline": "Judge Synthesis: Neutral Bias (46% Heuristic Estimate over 3 Months)",
+        "balanced_thesis": "Comparing Bull and Bear arguments for Reliance Industries Limited (RELIANCE), the Judge Agent assigns a Neutral research stance with a 46% heuristic directional estimate over a 3 Months horizon. Verified fundamental metrics show ROE of +8.76%, profit margin of +6.85%, and 3M return of +3.59%.",
+        "forecast_direction": "Neutral",
+        "probability_estimate": 46,
+        "probability_basis": "Heuristic blend of fundamental score (Bull 20 vs Bear 29), 3-month trend/volatility, and verified shock adjustments (net shock delta: +0%). Unverified rumors and quarantined prompt-injection inputs were excluded from directional scoring.",
+        "probability_disclaimer": "HEURISTIC / ILLUSTRATIVE ESTIMATE ONLY: This percentage is an educational multi-factor synthesis score, NOT a statistically calibrated or backtested market prediction.",
+        "time_horizon": "3 Months",
+        "risk_level": "High",
+        "supporting_evidence": [
+          "Current Price: \u20b91,324.90 (-0.17% daily) | Source: Yahoo Finance / NSE (RELIANCE.NS)",
+          "Valuation & Profitability: P/E 22.0303x | ROE +8.76% | Net Margin +6.85%",
+          "3M Trend & Risk: 3M Return +3.59% | Annualized Volatility 31.29% | 3M Max Drawdown 9.46%"
+        ],
+        "beginner_explanation": "Think of Reliance Industries Limited like weighing strengths against risks on a scale. On the positive side, the company operates in Energy with profit margins around +6.85%. On the risk side, stock prices fluctuate (up to 9.46% pullback in the past 3 months), and unverified headlines can create noise. Overall, the evidence leans neutral with high risk \u2014 always diversify and never rely on a single stock."
+      },
+      "verification": {
+        "overall_confidence": 96,
+        "confidence_label": "High Evidence Grounding",
+        "sources": [
+          {
+            "id": "src-market-data",
+            "name": "Yahoo Finance / NSE (RELIANCE.NS)",
+            "url": "https://finance.yahoo.com/quote/RELIANCE.NS",
+            "source_type": "market_data",
+            "retrieved_at": "2026-12-09 22:21:11 IST",
+            "checked": true,
+            "note": "Direct historical OHLCV and fundamental metrics retrieved from Yahoo Finance."
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Healthy top-line expansion with revenue growth at 29.8% YoY.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Derived from reported revenueGrowth metric."
+          },
+          {
+            "claim": "Positive 3-month price trend (+3.59%) shows constructive institutional accumulation.",
+            "agent": "Bull Researcher",
+            "status": "verified",
+            "source_ids": [
+              "src-market-data"
+            ],
+            "evidence_note": "Calculated from 3-month closing price history."
+          }
+        ],
+        "security_alerts": [],
+        "untrusted_data_policy": "All external news headlines, URLs, and user-submitted Market Shock documents are treated strictly as UNTRUSTED DATA. Prompt-injection directives are quarantined and ignored, and uncorroborated claims are explicitly marked unverified."
+      },
+      "applied_shock_ids": [],
+      "educational_disclaimer": "EDUCATIONAL RESEARCH ONLY: SIGNAL AI is an educational market-research simulation. Outputs, probabilities, and agent theses are heuristic/illustrative assessments and do NOT constitute SEBI-registered investment advice, buy/sell recommendations, or guaranteed forecasts."
+    }
+  ],
+  "shocks": {},
+  "portfolio": {
+    "starting_balance": 100000.0,
+    "cash_balance": 100000.0,
+    "holdings": []
+  }
+}

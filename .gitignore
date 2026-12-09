@@ -1,0 +1,22 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.sqlite3
+*.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Environment & local state
+.env
+.env.local
+backend/data/runtime_*.json
+
+# OS
+.DS_Store
